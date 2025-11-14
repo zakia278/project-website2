@@ -1,0 +1,130 @@
+
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+
+}
+body{
+   
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    text-align: center; 
+    font-family: 'Source Sans Pro' , sans-serif;
+    color: #404040;
+    min-height: 100vh;
+    min-width: 100vw;
+    overflow: hidden;
+    
+
+}
+.main-content{
+    height: 100vh;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+    background-color: #fff;
+    padding: 60px 40px;
+    
+    
+}
+form{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-top: 20px;
+
+}
+.img-main{
+    border-radius: 50%;
+    display: flex;
+    justify-items: center;
+    width: 150px;
+    margin: 0 auto;
+}
+input[type="text"],
+input[type="email"],
+input[type="file"]{
+    padding: 10px;
+    border: 2px solid#ccc;
+    border-radius: 5px;
+    font-size: 1rem;
+}
+.main-content h2{
+    font-weight: bold;
+    font-size: 3rem;
+
+}
+.main-content p:not(.fine-print){
+    margin-top: 20px;
+    text-align: start;
+    color: #404040;
+    
+}
+
+.subheading{
+    font-size: 1rem;
+    font-weight:  bold;
+}
+.btn.btn-primary{
+    background-color: #8a71ec;
+    color: #fff;
+    border: none;
+    height: 30px;
+    border-radius: 5px;
+    font-family: 'Source Sans Pro', sans-serif;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+
+}
+.btn.btn-primary:hover{
+    background-color: #b7a7f6;
+    color: #fff;
+}
+.fine-print{
+    margin-top: 20px;
+    color: #ccc;
+    text-align: center;
+    
+}
+.intro{
+    position: relative;
+    height: 100vh;
+    width: 50vw;
+    background-image: url(./images/intro-bg.png);
+    background-repeat: no-repeat;
+    background-color: #8a71ec; 
+    background-size: cover; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 80px;
+    color: #fff;
+}
+.intro h1{
+    font-size: 3.8rem;
+    font-weight: 300;
+    line-height: 1.2;
+    text-align: center;
+}
+.intro strong{
+    font-weight: 900;
+}
+.beta-text{
+    position: absolute;
+    bottom: 40px;
+    left: 270px;
+    font-size: 1.4rem;
+    font-weight: bold;
+}
+.top-text{
+    position: absolute;
+    top: 3px;
+    left: 290px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
